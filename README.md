@@ -293,15 +293,33 @@ If you use this code in your research, please cite our paper:
 
 ## License
 
-This repository is distributed under the [GNU General Public License v3.0](LICENSE).
+The [PolyForm Noncommercial License 1.0.0](LICENSE) covers the domain repair
+solver and supporting scripts, except for the components listed below. It also
+covers this project's adaptations of [Diagnoser](https://github.com/Songtuan-Lin/diagnoser).
 
-It incorporates or builds upon code from:
+You may use, modify, and share this software for noncommercial purposes.
+When sharing copies, include the license text or its
+[official URL](https://polyformproject.org/licenses/noncommercial/1.0.0)
+and retain any required notices. See the license for the full terms, including
+permitted uses by educational institutions and public research organizations.
 
-- [Diagnoser](https://github.com/Songtuan-Lin/diagnoser) – *no explicit license*
-- [Fast Downward](https://github.com/aibasel/downward) – GPL v3
-- [Powerlifted](https://github.com/abcorrea/powerlifted) – GPL v3
-- [lpopt](https://dbai.tuwien.ac.at/proj/lpopt/) – GPL v3
-- [clingo](https://github.com/potassco/clingo) – MIT
+### Exceptions and third-party software
 
-As required by the GPL, this repository as a whole is licensed under GPL v3.  
-MIT-licensed portions retain their original license notices.
+- [Fast Downward](https://github.com/aibasel/downward) in `fd/` and `fd2/` and
+  [Powerlifted](https://github.com/abcorrea/powerlifted) in `pwl/` retain their
+  [GNU GPL v3](LICENSES/GPL-3.0.txt) terms. See also the
+  [Fast Downward license notice](fd2/README.md#license).
+- [heuristic_tools/heuristic.py](heuristic_tools/heuristic.py) includes code
+  from Fast Downward and remains under the GPL v3.
+- The bundled `relaxation_generator/` tree, benchmark inputs in `input/`,
+  and experiment results in `exp_logs_anu/` and `exp_logs_csv/` retain their
+  previous terms, including any component-specific licenses such as the
+  [organic synthesis benchmark license](relaxation_generator/benchmarks/organic-synthesis-original/Licence.txt).
+- External dependencies retain their own licenses, including
+  [lpopt](https://dbai.tuwien.ac.at/proj/lpopt/) and
+  [clingo](https://github.com/potassco/clingo). All third-party license
+  notices continue to apply.
+
+The PolyForm license adds no restrictions to GPL-covered code. If you distribute
+a combined work covered by the GPL, you must comply with the GPL for that work
+as a whole. Copies previously distributed under the GPL keep their GPL permissions.
